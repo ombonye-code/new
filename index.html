@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FBI DATABASE | Frank Ombonye</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard">
+  <!-- Splash -->
+  <div id="splash">
+    <h1>FEDERAL DATABASE SYSTEM</h1>
+    <p>Loading Case File... <span id="loading-dots"></span></p>
+  </div>
+
+  <!-- Terminal overlay (toggle with ` key) -->
+  <div id="terminal">
+    <div id="terminal-output"></div>
+    <input id="terminal-input" placeholder=">_ enter command (help)" />
+  </div>
+
+  <header>
+    <div class="brand">
+      <img src="img/patterson-rich.jpg" alt="" class="brand-watermark" />
+      <h1 class="logo">FBI CYBER OPS</h1>
+      <p class="subtitle">Case File: Frank Ombonye — Agent Profile</p>
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">Agent File</a></li>
+        <li><a href="projects.html">Operations</a></li>
+        <li><a href="skills.html">Capabilities</a></li>
+        <li><a href="contact.html">Secure Channel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero dashboard-hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <h2 class="glitch" data-text="ACCESS GRANTED">ACCESS GRANTED</h2>
+        <p class="sub-text">Welcome Agent Ombonye — loading dossier & system logs.</p>
+
+        <div class="search-row">
+          <input id="case-search" placeholder="🔍 Search case files, operations, keywords..." />
+          <button id="search-btn">SEARCH</button>
+        </div>
+
+        <div class="quick-cards">
+          <div class="card">
+            <h3>Clearance</h3>
+            <p>LEVEL: TOP SECRET</p>
+          </div>
+          <div class="card">
+            <h3>Missions</h3>
+            <p>Active: 3</p>
+          </div>
+          <div class="card">
+            <h3>Last Login</h3>
+            <p id="last-login">—</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="system-feed">
+      <h2>Live System Feed</h2>
+      <ul id="log-feed" class="log-feed">
+        <li>[08:32] Patterson: Pulling data from mainframe...</li>
+        <li>[08:33] Rich DotCom: "I could've hacked this in 2 minutes 😂"</li>
+      </ul>
+    </section>
+
+    <section class="highlight-ops">
+      <h2>Quick Ops</h2>
+      <div class="ops-grid">
+        <div class="ops-card" data-modal="portfolio">Portfolio Dossier</div>
+        <div class="ops-card" data-modal="todo">Todo App Report</div>
+        <div class="ops-card" data-modal="api">API Dashboard Logs</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Federal Database Simulation — Case File Frank Ombonye</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

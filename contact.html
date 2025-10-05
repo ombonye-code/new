@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Secure Channel — Frank Ombonye</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="img/patterson-rich.jpg" alt="" class="brand-watermark" />
+      <h1 class="logo">SECURE CHANNEL</h1>
+      <p class="subtitle">Send a secure message (simulated)</p>
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Agent File</a></li>
+        <li><a href="projects.html">Operations</a></li>
+        <li><a href="skills.html">Capabilities</a></li>
+        <li><a href="contact.html" class="active">Secure Channel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <section class="contact-box">
+      <h2>Secure Message</h2>
+      <p>This is a simulated secure channel. Your message will not be sent anywhere — it demonstrates the UI only.</p>
+
+      <form id="secure-form">
+        <label>Alias</label>
+        <input id="alias" required placeholder="Agent name or alias" />
+
+        <label>Subject</label>
+        <input id="subject" required placeholder="Brief subject" />
+
+        <label>Message</label>
+        <textarea id="message" rows="6" required placeholder="Your confidential message"></textarea>
+
+        <button type="submit" class="btn">Encrypt & Send (Simulated)</button>
+      </form>
+
+      <div id="secure-response" class="secure-response" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Federal Database Simulation — Secure Channel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

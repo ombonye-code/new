@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Operations — Frank Ombonye</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="img/patterson-rich.jpg" alt="" class="brand-watermark" />
+      <h1 class="logo">OPERATIONS</h1>
+      <p class="subtitle">Active Missions & Reports</p>
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Agent File</a></li>
+        <li><a href="projects.html" class="active">Operations</a></li>
+        <li><a href="skills.html">Capabilities</a></li>
+        <li><a href="contact.html">Secure Channel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="operations">
+    <section class="projects-grid">
+      <article class="project-card" data-id="portfolio">
+        <h3>Portfolio Website</h3>
+        <p>Case: Portfolio — Tools: HTML, CSS, JS — Status: Active</p>
+        <button class="open-modal" data-id="portfolio">Open Dossier</button>
+      </article>
+
+      <article class="project-card" data-id="todo">
+        <h3>Todo App</h3>
+        <p>Case: Productivity App — Tools: Vanilla JS — Status: Complete</p>
+        <button class="open-modal" data-id="todo">Open Dossier</button>
+      </article>
+
+      <article class="project-card" data-id="api">
+        <h3>API Dashboard</h3>
+        <p>Case: Dashboard — Tools: APIs, Fetch — Status: In Progress</p>
+        <button class="open-modal" data-id="api">Open Dossier</button>
+      </article>
+
+      <article class="project-card" data-id="experimental">
+        <h3>Experimental: Campus Hustle App</h3>
+        <p>Case: Taskit — Tools: .NET MAUI (prototype) — Status: WIP</p>
+        <button class="open-modal" data-id="experimental">Open Dossier</button>
+      </article>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <button id="modal-close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Federal Database Simulation — Operations</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
